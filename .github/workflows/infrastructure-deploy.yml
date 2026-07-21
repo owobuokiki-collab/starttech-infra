@@ -8,7 +8,7 @@ on:
 
 jobs:
   terraform:
-    name: Terraform fmt, validate, apply
+    name: Terraform fmt, validate, plan
     runs-on: ubuntu-latest
 
     defaults:
@@ -40,5 +40,5 @@ jobs:
       - name: Terraform Validate
         run: terraform validate
 
-      - name: Terraform Apply
-        run: terraform apply -auto-approve
+      - name: Terraform Plan
+        run: terraform plan
