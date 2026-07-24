@@ -1,6 +1,13 @@
 terraform {
   required_version = ">= 1.5.0"
 
+   backend "s3" {
+    bucket  = "starttech-terraform-state-160172541521"
+    key     = "terraform.tfstate"
+    region  = "us-east-1"
+    encrypt = true
+  }
+
   required_providers {
     aws = {
       source  = "hashicorp/aws"
